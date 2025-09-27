@@ -1,0 +1,2 @@
+Node js - as a backend application
+virtual env = package in node
